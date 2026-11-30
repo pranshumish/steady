@@ -88,7 +88,8 @@ Integration tests create two test accounts and task records in the running datab
 Start here: [Complete beginner’s handbook, DBMS purpose assessment and recommended improvements](docs/BEGINNERS_HANDBOOK.md). It explains the project from zero, with examples, setup help, viva answers and official references.
 
 - [Easy explanation, architecture and demonstration](docs/guide.md)
-- [Database justification, ER diagram and calculations](docs/database.md)
+- [Database justification, Chen & Crow's-foot ER diagrams, and calculations](docs/database.md)
+- [Chen ER diagram (vector SVG)](docs/er-diagram-chen.svg)
 - [API and privacy contract](docs/api-and-privacy.md)
 - [Implemented scope and verification status](docs/implementation-status.md)
 

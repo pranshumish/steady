@@ -10,7 +10,18 @@ MongoDB owns optional timestamped browser observations (`activity_events`) and a
 
 Both systems could be implemented using PostgreSQL alone. MongoDB is a deliberate educational design choice, not a claim that SQL cannot store events. Its cost is a second operational dependency and no built-in foreign key to SQL users or devices. The API must validate those references. Daily reports query both stores; they are not a globally atomic snapshot.
 
-## Relational ER diagram
+## Chen ER diagram
+
+For conceptual entity-relationship modeling, [er-diagram-chen.svg](./er-diagram-chen.svg) renders all 20 PostgreSQL 17 tables in textbook **Chen notation** (regenerated via `python3 scripts/generate-chen-er.py`):
+- **Strong entities** (`USERS`, `AUTH_SESSIONS`, `AUTH_EVENTS`, `PROJECTS`, `TASKS`, `DAILY_PLANS`, `FOCUS_SESSIONS`, `TASK_CHECKPOINTS`, `CHECKINS`, `DEVICES`, `TASK_EVENTS`, `OUTBOX_EVENTS`, plus domain lookup/ledger tables `TASK_STATUSES`, `TASK_EVENT_TYPES`, `ACTIVITY_CATEGORIES`, `SCHEMA_MIGRATIONS`).
+- **Weak entities & identifying relationships:** `USER_PREFERENCES` (`1:1` identifying via `USERS.id`), `WORK_SEGMENTS` (`id` partial key, `measures`), and `CONSENT_EVENTS` (`id` partial key, `audits`).
+- **Associative entity (`M:N`):** `PLAN_TASKS` connecting `DAILY_PLANS` and `TASKS` with relationship attributes `position` and `planned_minutes`.
+- **Derived attributes (dashed ovals):** `work_segments.duration_seconds` (`GENERATED ALWAYS ... STORED`) and `devices.consent_epoch` (lock-guarded cache audited by `v_consent_epoch_drift`).
+- **Non-FK attributes only:** Foreign keys (`user_id`, `task_id`, `project_id`, `parent_task_id`, `plan_id`, `session_id`, `device_id`, `task_event_id`, `status`, `event_type`, `old_status`, `new_status`) are represented by relationship diamonds rather than attribute ovals; solid underlines denote primary keys and `{UK}` marks single-column unique keys.
+
+![Steady Chen ER Diagram](./er-diagram-chen.svg)
+
+## Relational ER diagram (Crow's-foot)
 
 A crow's-foot line ending in `o{` means zero or more rows. Optional project, parent and session relationships are shown with `o|`. Every owned table carries a composite `(user_id, id)` reference chain to `users`; selected ownership edges are omitted below where redundant for readability. Both `db/001_schema.sql` and `db/002_integrity_hardening.sql` contain the authoritative constraints.
 

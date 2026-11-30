@@ -1,0 +1,540 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3800" height="2620" viewBox="0 0 3800 2620" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="3800" height="2620" fill="#ffffff" />
+<text x="1900" y="58" text-anchor="middle" font-size="34" font-weight="700" fill="#0f172a">Steady — Conceptual ER Diagram (Chen Notation) · 20 PostgreSQL 17 Entities</text>
+<text x="1900" y="94" text-anchor="middle" font-size="16" font-weight="500" fill="#475569">Derived from db/001_schema.sql &amp; db/002_integrity_hardening.sql · Weak entities, associative M:N relation, derived attributes, total/partial participation &amp; non-FK attributes</text>
+<line x1="1667.0" y1="238.6" x2="1355.2" y2="176.9" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1671.0" y1="230.0" x2="1518.9" y2="181.9" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1724.1" y1="230.0" x2="1678.2" y2="185.6" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1778.7" y1="230.0" x2="1830.0" y2="185.4" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1829.0" y1="230.0" x2="1983.8" y2="181.0" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1833.0" y1="238.4" x2="2130.2" y2="179.0" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2951.5" y1="230.0" x2="2864.0" y2="184.9" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="3000.0" y1="230.0" x2="3000.0" y2="188.0" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="3048.5" y1="230.0" x2="3133.4" y2="186.3" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="3500.0" y1="230.0" x2="3457.1" y2="187.1" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="3551.5" y1="230.0" x2="3596.6" y2="187.4" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="201.1" y1="705.0" x2="139.3" y2="758.3" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="256.3" y1="705.0" x2="311.4" y2="757.4" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="208.7" y1="705.0" x2="100.0" y2="832.4" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="231.5" y1="705.0" x2="238.9" y2="832.0" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="254.3" y1="705.0" x2="378.1" y2="832.6" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="656.1" y1="705.0" x2="594.3" y2="758.3" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="712.6" y1="705.0" x2="771.4" y2="758.2" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="670.6" y1="705.0" x2="600.2" y2="827.2" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="699.4" y1="705.0" x2="769.7" y2="827.2" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1085.6" y1="711.0" x2="1038.9" y2="770.4" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1137.3" y1="711.0" x2="1189.4" y2="770.3" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1480.7" y1="655.0" x2="1399.6" y2="623.4" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1465.0" y1="677.8" x2="1416.8" y2="676.4" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1470.0" y1="705.0" x2="1407.5" y2="725.8" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2424.0" y1="655.0" x2="2537.9" y2="590.4" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2464.0" y1="663.2" x2="2537.7" y2="648.5" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2464.0" y1="688.0" x2="2533.2" y2="694.6" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2436.4" y1="705.0" x2="2531.4" y2="747.1" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2418.7" y1="705.0" x2="2574.4" y2="805.5" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2390.6" y1="705.0" x2="2432.4" y2="804.1" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2880.8" y1="705.0" x2="2807.3" y2="758.7" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2915.0" y1="705.0" x2="2915.0" y2="757.0" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2949.2" y1="705.0" x2="3022.7" y2="758.7" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2896.1" y1="705.0" x2="2803.2" y2="827.6" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2915.0" y1="705.0" x2="2915.0" y2="827.0" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2934.7" y1="705.0" x2="3031.1" y2="827.3" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="3420.0" y1="655.0" x2="3299.6" y2="594.8" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="3391.0" y1="667.4" x2="3317.2" y2="655.6" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="3391.0" y1="693.3" x2="3316.8" y2="705.9" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="3421.4" y1="705.0" x2="3292.3" y2="771.4" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="3532.5" y1="655.0" x2="3629.5" y2="616.2" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="3549.0" y1="678.0" x2="3601.3" y2="676.7" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="3541.4" y1="705.0" x2="3628.8" y2="735.6" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="3370.0" y1="1158.9" x2="3324.4" y2="1149.4" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="3370.0" y1="1198.4" x2="3327.9" y2="1206.2" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="3470.0" y1="1207.0" x2="3470.0" y2="1262.0" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="3570.0" y1="1159.5" x2="3602.9" y2="1152.7" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="3570.0" y1="1197.9" x2="3603.2" y2="1203.9" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2344.0" y1="983.9" x2="2407.5" y2="973.5" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2344.0" y1="1014.7" x2="2406.5" y2="1024.1" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1854.0" y1="1334.0" x2="1757.0" y2="1237.0" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1821.5" y1="1334.0" x2="1732.0" y2="1294.2" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1923.3" y1="1334.0" x2="2076.2" y2="1242.3" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1970.0" y1="1334.6" x2="2094.7" y2="1299.4" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1938.7" y1="1386.0" x2="2032.4" y2="1427.5" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1937.6" y1="1386.0" x2="2155.5" y2="1484.4" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1810.2" y1="1386.0" x2="1668.3" y2="1438.9" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1848.1" y1="1386.0" x2="1711.2" y2="1497.7" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2793.3" y1="1335.0" x2="2731.7" y2="1242.5" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2827.6" y1="1335.0" x2="2892.7" y2="1242.5" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2890.8" y1="1335.0" x2="2974.3" y2="1309.1" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2900.0" y1="1364.2" x2="2935.0" y2="1365.8" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1196.8" y1="1895.0" x2="1079.3" y2="1848.5" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1166.0" y1="1918.1" x2="1107.0" y2="1916.9" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1191.7" y1="1945.0" x2="1090.7" y2="1981.9" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1326.2" y1="1895.0" x2="1440.5" y2="1851.8" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1354.0" y1="1917.9" x2="1416.2" y2="1916.5" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1335.0" y1="1945.0" x2="1445.0" y2="1981.7" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1160.0" y1="2318.2" x2="1096.1" y2="2301.0" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1160.0" y1="2359.0" x2="1105.8" y2="2366.5" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1260.0" y1="2372.0" x2="1260.0" y2="2447.0" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1360.0" y1="2345.0" x2="1392.8" y2="2345.0" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1854.0" y1="1945.0" x2="1772.6" y2="2023.1" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1880.0" y1="1945.0" x2="1880.0" y2="2097.0" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="1906.0" y1="1945.0" x2="1986.9" y2="2022.6" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2558.0" y1="1923.4" x2="2470.5" y2="1906.7" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2558.0" y1="1952.7" x2="2488.3" y2="1962.8" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="3262.0" y1="2133.2" x2="3321.4" y2="2119.8" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="3262.0" y1="2170.8" x2="3318.7" y2="2180.0" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2564.6" y1="2340.0" x2="2458.7" y2="2307.0" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2554.0" y1="2368.6" x2="2449.5" y2="2372.8" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2618.3" y1="2390.0" x2="2553.7" y2="2450.5" stroke="#94a3b8" stroke-width="1.6" />
+<line x1="2669.3" y1="2390.0" x2="2728.2" y2="2450.7" stroke="#94a3b8" stroke-width="1.6" />
+<polyline points="230.0,431.0 230.0,315.0 1685.0,315.0 1685.0,280.0" fill="none" stroke="#334155" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="201.0" y="406.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="212.0" y="420.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">1</text>
+<polyline points="230.0,499.0 230.0,655.0" fill="none" stroke="#334155" stroke-width="6.4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="230.0,499.0 230.0,655.0" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="miter" stroke-linecap="square" />
+<rect x="201.0" y="620.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="212.0" y="634.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">N</text>
+<polyline points="685.0,431.0 685.0,330.0 1702.0,330.0 1702.0,280.0" fill="none" stroke="#334155" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="656.0" y="406.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="667.0" y="420.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">1</text>
+<polyline points="685.0,499.0 685.0,655.0" fill="none" stroke="#334155" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="656.0" y="620.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="667.0" y="634.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">N</text>
+<polyline points="1110.0,431.0 1110.0,345.0 1719.0,345.0 1719.0,280.0" fill="none" stroke="#0f766e" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1081.0" y="406.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="1092.0" y="420.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">1</text>
+<polyline points="1110.0,499.0 1110.0,649.0" fill="none" stroke="#0f766e" stroke-width="6.4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="1110.0,499.0 1110.0,649.0" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="miter" stroke-linecap="square" />
+<rect x="1081.0" y="614.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="1092.0" y="628.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">1</text>
+<polyline points="1545.0,431.0 1545.0,360.0 1736.0,360.0 1736.0,280.0" fill="none" stroke="#334155" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1516.0" y="406.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="1527.0" y="420.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">1</text>
+<polyline points="1545.0,499.0 1545.0,655.0" fill="none" stroke="#334155" stroke-width="6.4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="1545.0,499.0 1545.0,655.0" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="miter" stroke-linecap="square" />
+<rect x="1516.0" y="620.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="1527.0" y="634.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">N</text>
+<polyline points="1880.0,431.0 1880.0,375.0 1753.0,375.0 1753.0,280.0" fill="none" stroke="#334155" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1851.0" y="406.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="1862.0" y="420.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">1</text>
+<polyline points="1880.0,499.0 1880.0,1334.0" fill="none" stroke="#334155" stroke-width="6.4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="1880.0,499.0 1880.0,1334.0" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="miter" stroke-linecap="square" />
+<rect x="1851.0" y="1299.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="1862.0" y="1313.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">N</text>
+<polyline points="2380.0,431.0 2380.0,360.0 1770.0,360.0 1770.0,280.0" fill="none" stroke="#334155" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="2351.0" y="406.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="2362.0" y="420.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">1</text>
+<polyline points="2380.0,499.0 2380.0,655.0" fill="none" stroke="#334155" stroke-width="6.4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="2380.0,499.0 2380.0,655.0" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="miter" stroke-linecap="square" />
+<rect x="2351.0" y="620.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="2362.0" y="634.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">N</text>
+<polyline points="2915.0,431.0 2915.0,345.0 1787.0,345.0 1787.0,280.0" fill="none" stroke="#334155" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="2886.0" y="406.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="2897.0" y="420.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">1</text>
+<polyline points="2915.0,499.0 2915.0,655.0" fill="none" stroke="#334155" stroke-width="6.4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="2915.0,499.0 2915.0,655.0" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="miter" stroke-linecap="square" />
+<rect x="2886.0" y="620.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="2897.0" y="634.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">N</text>
+<polyline points="3470.0,431.0 3470.0,330.0 1804.0,330.0 1804.0,280.0" fill="none" stroke="#334155" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="3441.0" y="406.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="3452.0" y="420.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">1</text>
+<polyline points="3470.0,499.0 3470.0,655.0" fill="none" stroke="#334155" stroke-width="6.4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="3470.0,499.0 3470.0,655.0" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="miter" stroke-linecap="square" />
+<rect x="3441.0" y="620.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="3452.0" y="634.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">N</text>
+<polyline points="1545.0,705.0 1545.0,936.0" fill="none" stroke="#334155" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1552.0" y="714.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="1563.0" y="728.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">1</text>
+<polyline points="1545.0,1004.0 1545.0,1150.0 1822.0,1150.0 1822.0,1334.0" fill="none" stroke="#334155" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1793.0" y="1297.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="1804.0" y="1311.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">N</text>
+<polyline points="2340.0,705.0 2340.0,880.0 2245.0,880.0 2245.0,964.0" fill="none" stroke="#b45309" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="2311.0" y="714.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="2322.0" y="728.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">M</text>
+<polyline points="2245.0,1036.0 2245.0,1150.0 1940.0,1150.0 1940.0,1334.0" fill="none" stroke="#b45309" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1947.0" y="1297.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="1958.0" y="1311.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">N</text>
+<polyline points="1790.0,1348.0 1590.0,1348.0 1590.0,1298.0 1455.0,1298.0 1455.0,1326.0" fill="none" stroke="#334155" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1755.0" y="1321.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="1766.0" y="1335.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">1</text>
+<rect x="1738.0" y="1304.0" width="56" height="16" rx="3" fill="#ffffff" opacity="0.92" />
+<text x="1766.0" y="1316.0" text-anchor="middle" font-size="12" font-style="italic" fill="#475569">(parent)</text>
+<polyline points="1455.0,1394.0 1455.0,1418.0 1590.0,1418.0 1590.0,1372.0 1790.0,1372.0" fill="none" stroke="#334155" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1755.0" y="1377.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="1766.0" y="1391.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">N</text>
+<rect x="1738.0" y="1398.0" width="56" height="16" rx="3" fill="#ffffff" opacity="0.92" />
+<text x="1766.0" y="1410.0" text-anchor="middle" font-size="12" font-style="italic" fill="#475569">(subtask)</text>
+<polyline points="2720.0,1360.0 2460.0,1360.0" fill="none" stroke="#334155" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="2687.0" y="1331.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="2698.0" y="1345.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">1</text>
+<polyline points="2300.0,1360.0 1970.0,1360.0" fill="none" stroke="#334155" stroke-width="6.4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="2300.0,1360.0 1970.0,1360.0" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="miter" stroke-linecap="square" />
+<rect x="1981.0" y="1331.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="1992.0" y="1345.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">N</text>
+<polyline points="3470.0,705.0 3470.0,926.0" fill="none" stroke="#0f766e" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="3477.0" y="714.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="3488.0" y="728.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">1</text>
+<polyline points="3470.0,994.0 3470.0,1153.0" fill="none" stroke="#0f766e" stroke-width="6.4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="3470.0,994.0 3470.0,1153.0" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="miter" stroke-linecap="square" />
+<rect x="3477.0" y="1118.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="3488.0" y="1132.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">N</text>
+<polyline points="1825.0,1386.0 1825.0,1580.0 1260.0,1580.0 1260.0,1646.0" fill="none" stroke="#334155" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1796.0" y="1395.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="1807.0" y="1409.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">1</text>
+<polyline points="1260.0,1714.0 1260.0,1895.0" fill="none" stroke="#334155" stroke-width="6.4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="1260.0,1714.0 1260.0,1895.0" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="miter" stroke-linecap="square" />
+<rect x="1267.0" y="1860.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="1278.0" y="1874.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">N</text>
+<polyline points="1260.0,1945.0 1260.0,2106.0" fill="none" stroke="#0f766e" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1267.0" y="1954.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="1278.0" y="1968.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">1</text>
+<polyline points="1260.0,2174.0 1260.0,2318.0" fill="none" stroke="#0f766e" stroke-width="6.4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="1260.0,2174.0 1260.0,2318.0" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="miter" stroke-linecap="square" />
+<rect x="1267.0" y="2283.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="1278.0" y="2297.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">N</text>
+<polyline points="1880.0,1386.0 1880.0,1646.0" fill="none" stroke="#334155" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1887.0" y="1395.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="1898.0" y="1409.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">1</text>
+<polyline points="1880.0,1714.0 1880.0,1895.0" fill="none" stroke="#334155" stroke-width="6.4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="1880.0,1714.0 1880.0,1895.0" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="miter" stroke-linecap="square" />
+<rect x="1887.0" y="1860.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="1898.0" y="1874.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">N</text>
+<polyline points="1945.0,1386.0 1945.0,1580.0 2245.0,1580.0 2245.0,1646.0" fill="none" stroke="#334155" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1952.0" y="1395.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="1963.0" y="1409.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">1</text>
+<polyline points="2245.0,1714.0 2245.0,1805.0 2585.0,1805.0 2585.0,1915.0" fill="none" stroke="#334155" stroke-width="6.4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="2245.0,1714.0 2245.0,1805.0 2585.0,1805.0 2585.0,1915.0" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="miter" stroke-linecap="square" />
+<rect x="2554.0" y="1880.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="2565.0" y="1894.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">N</text>
+<polyline points="2770.0,1385.0 2770.0,1515.0 2575.0,1515.0 2575.0,1616.0" fill="none" stroke="#334155" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="2741.0" y="1394.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="2752.0" y="1408.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">1</text>
+<polyline points="2575.0,1684.0 2575.0,1765.0 2645.0,1765.0 2645.0,1915.0" fill="none" stroke="#334155" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="2652.0" y="1880.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="2663.0" y="1894.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">N</text>
+<polyline points="2855.0,1385.0 2855.0,1515.0 2885.0,1515.0 2885.0,1616.0" fill="none" stroke="#334155" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="2862.0" y="1394.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="2873.0" y="1408.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">1</text>
+<polyline points="2885.0,1684.0 2885.0,1785.0 2705.0,1785.0 2705.0,1915.0" fill="none" stroke="#334155" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="2712.0" y="1880.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="2723.0" y="1894.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">N</text>
+<polyline points="2645.0,1965.0 2645.0,2121.0" fill="none" stroke="#334155" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="2652.0" y="1974.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="2663.0" y="1988.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">1</text>
+<polyline points="2645.0,2189.0 2645.0,2340.0" fill="none" stroke="#334155" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="2652.0" y="2305.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="2663.0" y="2319.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">N</text>
+<polyline points="3165.0,2130.0 3165.0,1940.0 2980.0,1940.0" fill="none" stroke="#334155" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="3136.0" y="2097.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="3147.0" y="2111.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">1</text>
+<polyline points="2810.0,1940.0 2732.0,1940.0" fill="none" stroke="#334155" stroke-width="6.4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="2810.0,1940.0 2732.0,1940.0" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="miter" stroke-linecap="square" />
+<rect x="2743.0" y="1911.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="2754.0" y="1925.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">N</text>
+<polyline points="3165.0,2180.0 3165.0,2365.0 2980.0,2365.0" fill="none" stroke="#334155" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="3136.0" y="2189.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="3147.0" y="2203.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">1</text>
+<polyline points="2810.0,2365.0 2736.0,2365.0" fill="none" stroke="#334155" stroke-width="6.4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="2810.0,2365.0 2736.0,2365.0" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="miter" stroke-linecap="square" />
+<rect x="2747.0" y="2336.0" width="22" height="19" rx="4" fill="#ffffff" opacity="0.92" />
+<text x="2758.0" y="2350.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">N</text>
+<rect x="1667.0" y="230.0" width="166.0" height="50.0" rx="4" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2.2" />
+<text x="1750.0" y="260.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">USERS</text>
+<rect x="2888.0" y="230.0" width="224.0" height="50.0" rx="4" fill="#f8fafc" stroke="#334155" stroke-width="2.2" />
+<text x="3000.0" y="260.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">ACTIVITY_CATEGORIES</text>
+<text x="3000.0" y="298.0" text-anchor="middle" font-size="11.5" font-style="italic" fill="#475569">Mongo activity_events lookup</text>
+<rect x="3418.0" y="230.0" width="214.0" height="50.0" rx="4" fill="#f8fafc" stroke="#334155" stroke-width="2.2" />
+<text x="3525.0" y="260.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">SCHEMA_MIGRATIONS</text>
+<text x="3525.0" y="298.0" text-anchor="middle" font-size="11.5" font-style="italic" fill="#475569">SQL migration ledger</text>
+<rect x="142.0" y="655.0" width="176.0" height="50.0" rx="4" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2.2" />
+<text x="230.0" y="685.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">AUTH_SESSIONS</text>
+<rect x="601.0" y="655.0" width="168.0" height="50.0" rx="4" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2.2" />
+<text x="685.0" y="685.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">AUTH_EVENTS</text>
+<rect x="1003.0" y="649.0" width="214.0" height="62.0" rx="4" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.2" />
+<rect x="1008.0" y="654.0" width="204.0" height="52.0" rx="2" fill="none" stroke="#0f766e" stroke-width="1.6" />
+<text x="1110.0" y="677.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">USER_PREFERENCES</text>
+<text x="1110.0" y="694.0" text-anchor="middle" font-size="11" font-style="italic" fill="#475569">1:1 PK = USERS.id</text>
+<rect x="1465.0" y="655.0" width="160.0" height="50.0" rx="4" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2.2" />
+<text x="1545.0" y="685.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">PROJECTS</text>
+<rect x="2296.0" y="655.0" width="168.0" height="50.0" rx="4" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2.2" />
+<text x="2380.0" y="685.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">DAILY_PLANS</text>
+<rect x="2833.0" y="655.0" width="164.0" height="50.0" rx="4" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2.2" />
+<text x="2915.0" y="685.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">CHECKINS</text>
+<rect x="3391.0" y="655.0" width="158.0" height="50.0" rx="4" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2.2" />
+<text x="3470.0" y="685.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">DEVICES</text>
+<rect x="3370.0" y="1153.0" width="200.0" height="54.0" rx="4" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.2" />
+<rect x="3375.0" y="1158.0" width="190.0" height="44.0" rx="2" fill="none" stroke="#0f766e" stroke-width="1.6" />
+<text x="3470.0" y="1185.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">CONSENT_EVENTS</text>
+<rect x="2146.0" y="964.0" width="198.0" height="72.0" rx="4" fill="#fffbeb" stroke="#b45309" stroke-width="2.2" />
+<polygon points="2245.0,967.0 2341.0,1000.0 2245.0,1033.0 2149.0,1000.0" fill="#fef3c7" stroke="#b45309" stroke-width="1.8" />
+<text x="2245.0" y="1005.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">PLAN_TASKS</text>
+<rect x="1790.0" y="1334.0" width="180.0" height="52.0" rx="4" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2.2" />
+<text x="1880.0" y="1365.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">TASKS</text>
+<rect x="2720.0" y="1335.0" width="180.0" height="50.0" rx="4" fill="#f8fafc" stroke="#334155" stroke-width="2.2" />
+<text x="2810.0" y="1365.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">TASK_STATUSES</text>
+<rect x="1166.0" y="1895.0" width="188.0" height="50.0" rx="4" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2.2" />
+<text x="1260.0" y="1925.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">FOCUS_SESSIONS</text>
+<rect x="1160.0" y="2318.0" width="200.0" height="54.0" rx="4" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.2" />
+<rect x="1165.0" y="2323.0" width="190.0" height="44.0" rx="2" fill="none" stroke="#0f766e" stroke-width="1.6" />
+<text x="1260.0" y="2350.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">WORK_SEGMENTS</text>
+<rect x="1783.0" y="1895.0" width="194.0" height="50.0" rx="4" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2.2" />
+<text x="1880.0" y="1925.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">TASK_CHECKPOINTS</text>
+<rect x="2558.0" y="1915.0" width="174.0" height="50.0" rx="4" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2.2" />
+<text x="2645.0" y="1945.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">TASK_EVENTS</text>
+<rect x="3068.0" y="2130.0" width="194.0" height="50.0" rx="4" fill="#f8fafc" stroke="#334155" stroke-width="2.2" />
+<text x="3165.0" y="2160.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">TASK_EVENT_TYPES</text>
+<rect x="2554.0" y="2340.0" width="182.0" height="50.0" rx="4" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2.2" />
+<text x="2645.0" y="2370.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">OUTBOX_EVENTS</text>
+<rect x="45.0" y="1680.0" width="840.0" height="740.0" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2" />
+<text x="73.0" y="1720.0" font-size="20" font-weight="700" fill="#0f172a">Chen Notation Legend &amp; Implementation Notes</text>
+<line x1="73.0" y1="1736.0" x2="857.0" y2="1736.0" stroke="#cbd5e1" stroke-width="1.5" />
+<rect x="81.0" y="1760.0" width="124" height="36" rx="3" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2" />
+<text x="143.0" y="1783.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">ENTITY</text>
+<text x="235.0" y="1783.0" font-size="14" font-weight="600" fill="#0f172a">Strong Entity (independent primary key; gray header = domain lookup / ledger)</text>
+<rect x="81.0" y="1822.0" width="124" height="36" rx="3" fill="#f0fdfa" stroke="#0f766e" stroke-width="2" />
+<rect x="86.0" y="1827.0" width="114" height="26" rx="2" fill="none" stroke="#0f766e" stroke-width="1.4" />
+<text x="143.0" y="1845.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">WEAK</text>
+<text x="235.0" y="1845.0" font-size="13.5" font-weight="600" fill="#0f172a">Weak Entity (USER_PREFERENCES, WORK_SEGMENTS, CONSENT_EVENTS)</text>
+<polygon points="143.0,1880.0 199.0,1902.0 143.0,1924.0 87.0,1902.0" fill="#eef2ff" stroke="#3730a3" stroke-width="1.8" />
+<polygon points="143.0,1886.0 190.0,1902.0 143.0,1918.0 96.0,1902.0" fill="none" stroke="#3730a3" stroke-width="1.3" />
+<text x="143.0" y="1906.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#0f172a">rel</text>
+<text x="235.0" y="1907.0" font-size="13.5" font-weight="600" fill="#0f172a">Single diamond = Relationship · Double diamond = Identifying Relationship</text>
+<rect x="81.0" y="1944.0" width="124" height="40" rx="3" fill="#fffbeb" stroke="#b45309" stroke-width="2" />
+<polygon points="143.0,1947.0 202.0,1964.0 143.0,1981.0 84.0,1964.0" fill="#fef3c7" stroke="#b45309" stroke-width="1.5" />
+<text x="143.0" y="1968.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">PLAN_TASKS</text>
+<text x="235.0" y="1969.0" font-size="13.5" font-weight="600" fill="#0f172a">Associative Entity (M:N relationship with position &amp; planned_minutes)</text>
+<ellipse cx="113.0" cy="2026.0" rx="34" ry="15" fill="#ffffff" stroke="#475569" stroke-width="1.5" />
+<text x="113.0" y="2030.0" text-anchor="middle" font-size="12" font-weight="700" text-decoration="underline" fill="#0f172a">id</text>
+<ellipse cx="185.0" cy="2026.0" rx="34" ry="15" fill="#ffffff" stroke="#475569" stroke-width="1.5" />
+<text x="185.0" y="2030.0" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">id</text>
+<line x1="174.0" y1="2034.0" x2="196.0" y2="2034.0" stroke="#0f172a" stroke-width="1.4" stroke-dasharray="3,2" />
+<text x="235.0" y="2031.0" font-size="13.5" font-weight="600" fill="#0f172a">Solid underline = Primary Key · Dashed underline = Partial Key · {UK} = Unique</text>
+<ellipse cx="143.0" cy="2088.0" rx="56" ry="16" fill="#f8fafc" stroke="#0f766e" stroke-width="1.6" stroke-dasharray="5,3" />
+<text x="143.0" y="2092.0" text-anchor="middle" font-size="12" font-weight="500" fill="#0f172a">derived</text>
+<text x="235.0" y="2093.0" font-size="13.5" font-weight="600" fill="#0f172a">Derived / Cached Attribute (duration_seconds col; consent_epoch cache)</text>
+<line x1="87.0" y1="2147.0" x2="137.0" y2="2147.0" stroke="#334155" stroke-width="2" />
+<line x1="87.0" y1="2152.0" x2="137.0" y2="2152.0" stroke="#334155" stroke-width="2" />
+<line x1="151.0" y1="2150.0" x2="201.0" y2="2150.0" stroke="#334155" stroke-width="2" />
+<text x="235.0" y="2155.0" font-size="13.5" font-weight="600" fill="#0f172a">Double line = Total participation (mandatory) · Single line = Partial (optional)</text>
+<text x="75.0" y="2208.0" font-size="13.5" font-weight="700" fill="#0f172a">PostgreSQL Relational Mapping Notes:</text>
+<text x="75.0" y="2232.0" font-size="13.5" font-weight="400" fill="#475569">1. Foreign keys (user_id, task_id, project_id, parent_task_id, plan_id, session_id, device_id,</text>
+<text x="75.0" y="2256.0" font-size="13.5" font-weight="400" fill="#475569">   task_event_id, status, event_type, old_status, new_status) are omitted as ovals per Chen rules.</text>
+<text x="75.0" y="2280.0" font-size="13.5" font-weight="400" fill="#475569">2. Physical enforcement adds composite (user_id, id) FKs for tenant isolation, GiST exclusion on</text>
+<text x="75.0" y="2304.0" font-size="13.5" font-weight="400" fill="#475569">   WORK_SEGMENTS, depth&lt;=1 subtask triggers, immutable frozen DAILY_PLANS &amp; append-only logs,</text>
+<text x="75.0" y="2328.0" font-size="13.5" font-weight="400" fill="#475569">   and MongoDB 8 telemetry collections (activity_events with 30d TTL &amp; task_event_mirror).</text>
+<polygon points="230.0,431.0 325.0,465.0 230.0,499.0 135.0,465.0" fill="#eef2ff" stroke="#3730a3" stroke-width="2.0" />
+<text x="230.0" y="469.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">authenticates</text>
+<polygon points="685.0,431.0 751.0,465.0 685.0,499.0 619.0,465.0" fill="#eef2ff" stroke="#3730a3" stroke-width="2.0" />
+<text x="685.0" y="469.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">audits</text>
+<polygon points="1110.0,431.0 1190.0,465.0 1110.0,499.0 1030.0,465.0" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.0" />
+<polygon points="1110.0,436.0 1182.5,465.0 1110.0,494.0 1037.5,465.0" fill="none" stroke="#0f766e" stroke-width="1.5" />
+<text x="1110.0" y="469.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">configures</text>
+<polygon points="1545.0,431.0 1611.0,465.0 1545.0,499.0 1479.0,465.0" fill="#eef2ff" stroke="#3730a3" stroke-width="2.0" />
+<text x="1545.0" y="469.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">owns</text>
+<polygon points="1880.0,431.0 1946.0,465.0 1880.0,499.0 1814.0,465.0" fill="#eef2ff" stroke="#3730a3" stroke-width="2.0" />
+<text x="1880.0" y="469.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">owns</text>
+<polygon points="2380.0,431.0 2446.0,465.0 2380.0,499.0 2314.0,465.0" fill="#eef2ff" stroke="#3730a3" stroke-width="2.0" />
+<text x="2380.0" y="469.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">freezes</text>
+<polygon points="2915.0,431.0 2981.0,465.0 2915.0,499.0 2849.0,465.0" fill="#eef2ff" stroke="#3730a3" stroke-width="2.0" />
+<text x="2915.0" y="469.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">reports</text>
+<polygon points="3470.0,431.0 3536.0,465.0 3470.0,499.0 3404.0,465.0" fill="#eef2ff" stroke="#3730a3" stroke-width="2.0" />
+<text x="3470.0" y="469.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">pairs</text>
+<polygon points="3470.0,926.0 3536.0,960.0 3470.0,994.0 3404.0,960.0" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.0" />
+<polygon points="3470.0,931.0 3528.5,960.0 3470.0,989.0 3411.5,960.0" fill="none" stroke="#0f766e" stroke-width="1.5" />
+<text x="3470.0" y="964.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">audits</text>
+<polygon points="1545.0,936.0 1611.0,970.0 1545.0,1004.0 1479.0,970.0" fill="#eef2ff" stroke="#3730a3" stroke-width="2.0" />
+<text x="1545.0" y="974.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">groups</text>
+<polygon points="1455.0,1326.0 1530.0,1360.0 1455.0,1394.0 1380.0,1360.0" fill="#eef2ff" stroke="#3730a3" stroke-width="2.0" />
+<text x="1455.0" y="1364.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">parent_of</text>
+<text x="1370.0" y="1364.0" text-anchor="end" font-size="12" font-weight="600" font-style="italic" fill="#3730a3">[depth &lt;= 1]</text>
+<polygon points="2380.0,1326.0 2460.0,1360.0 2380.0,1394.0 2300.0,1360.0" fill="#eef2ff" stroke="#3730a3" stroke-width="2.0" />
+<text x="2380.0" y="1364.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">classifies</text>
+<polygon points="1260.0,1646.0 1330.0,1680.0 1260.0,1714.0 1190.0,1680.0" fill="#eef2ff" stroke="#3730a3" stroke-width="2.0" />
+<text x="1260.0" y="1684.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">receives</text>
+<polygon points="1260.0,2106.0 1330.0,2140.0 1260.0,2174.0 1190.0,2140.0" fill="#f0fdfa" stroke="#0f766e" stroke-width="2.0" />
+<polygon points="1260.0,2111.0 1322.5,2140.0 1260.0,2169.0 1197.5,2140.0" fill="none" stroke="#0f766e" stroke-width="1.5" />
+<text x="1260.0" y="2144.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">measures</text>
+<polygon points="1880.0,1646.0 1970.0,1680.0 1880.0,1714.0 1790.0,1680.0" fill="#eef2ff" stroke="#3730a3" stroke-width="2.0" />
+<text x="1880.0" y="1684.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">resumes_from</text>
+<polygon points="2245.0,1646.0 2311.0,1680.0 2245.0,1714.0 2179.0,1680.0" fill="#eef2ff" stroke="#3730a3" stroke-width="2.0" />
+<text x="2245.0" y="1684.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">logs</text>
+<polygon points="2575.0,1616.0 2660.0,1650.0 2575.0,1684.0 2490.0,1650.0" fill="#eef2ff" stroke="#3730a3" stroke-width="2.0" />
+<text x="2575.0" y="1654.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">records_old</text>
+<polygon points="2885.0,1616.0 2970.0,1650.0 2885.0,1684.0 2800.0,1650.0" fill="#eef2ff" stroke="#3730a3" stroke-width="2.0" />
+<text x="2885.0" y="1654.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">records_new</text>
+<polygon points="2895.0,1906.0 2980.0,1940.0 2895.0,1974.0 2810.0,1940.0" fill="#eef2ff" stroke="#3730a3" stroke-width="2.0" />
+<text x="2895.0" y="1944.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">categorizes</text>
+<polygon points="2645.0,2121.0 2725.0,2155.0 2645.0,2189.0 2565.0,2155.0" fill="#eef2ff" stroke="#3730a3" stroke-width="2.0" />
+<text x="2645.0" y="2159.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">dispatches</text>
+<polygon points="2895.0,2331.0 2980.0,2365.0 2895.0,2399.0 2810.0,2365.0" fill="#eef2ff" stroke="#3730a3" stroke-width="2.0" />
+<text x="2895.0" y="2369.5" text-anchor="middle" font-size="13" font-weight="600" fill="#0f172a">categorizes</text>
+<ellipse cx="1310.0" cy="168.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="1310.0" y="172.5" text-anchor="middle" font-size="12.5" font-weight="700" text-decoration="underline" fill="#0f172a">id</text>
+<ellipse cx="1475.0" cy="168.0" rx="69.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="1475.0" y="172.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">email {UK}</text>
+<ellipse cx="1660.0" cy="168.0" rx="83.1" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="1660.0" y="172.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">password_hash</text>
+<ellipse cx="1850.0" cy="168.0" rx="78.4" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="1850.0" y="172.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">display_name</text>
+<ellipse cx="2025.0" cy="168.0" rx="59.6" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2025.0" y="172.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">timezone</text>
+<ellipse cx="2185.0" cy="168.0" rx="69.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2185.0" y="172.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">created_at</text>
+<ellipse cx="2835.0" cy="170.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2835.0" y="174.5" text-anchor="middle" font-size="12.5" font-weight="700" text-decoration="underline" fill="#0f172a">code</text>
+<ellipse cx="3000.0" cy="170.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="3000.0" y="174.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">label</text>
+<ellipse cx="3165.0" cy="170.0" rx="73.7" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="3165.0" y="174.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">description</text>
+<ellipse cx="3440.0" cy="170.0" rx="54.9" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="3440.0" y="174.5" text-anchor="middle" font-size="12.5" font-weight="700" text-decoration="underline" fill="#0f172a">version</text>
+<ellipse cx="3615.0" cy="170.0" rx="69.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="3615.0" y="174.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">applied_at</text>
+<ellipse cx="120.0" cy="775.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="120.0" y="779.5" text-anchor="middle" font-size="12.5" font-weight="700" text-decoration="underline" fill="#0f172a">id</text>
+<ellipse cx="330.0" cy="775.0" rx="92.5" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="330.0" y="779.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">token_hash {UK}</text>
+<ellipse cx="85.0" cy="850.0" rx="69.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="85.0" y="854.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">csrf_token</text>
+<ellipse cx="240.0" cy="850.0" rx="69.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="240.0" y="854.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">expires_at</text>
+<ellipse cx="395.0" cy="850.0" rx="69.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="395.0" y="854.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">created_at</text>
+<ellipse cx="575.0" cy="775.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="575.0" y="779.5" text-anchor="middle" font-size="12.5" font-weight="700" text-decoration="underline" fill="#0f172a">id</text>
+<ellipse cx="790.0" cy="775.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="790.0" y="779.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">email</text>
+<ellipse cx="590.0" cy="845.0" rx="69.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="590.0" y="849.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">event_type</text>
+<ellipse cx="780.0" cy="845.0" rx="73.7" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="780.0" y="849.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">occurred_at</text>
+<ellipse cx="1025.0" cy="788.0" rx="69.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="1025.0" y="792.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">quiet_mode</text>
+<ellipse cx="1205.0" cy="788.0" rx="87.8" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="1205.0" y="792.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">reduced_motion</text>
+<ellipse cx="1365.0" cy="610.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="1365.0" y="614.5" text-anchor="middle" font-size="12.5" font-weight="700" text-decoration="underline" fill="#0f172a">id</text>
+<ellipse cx="1365.0" cy="675.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="1365.0" y="679.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">name</text>
+<ellipse cx="1365.0" cy="740.0" rx="69.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="1365.0" y="744.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">created_at</text>
+<ellipse cx="2565.0" cy="575.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2565.0" y="579.5" text-anchor="middle" font-size="12.5" font-weight="700" text-decoration="underline" fill="#0f172a">id</text>
+<ellipse cx="2590.0" cy="638.0" rx="64.3" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2590.0" y="642.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">plan_date</text>
+<ellipse cx="2590.0" cy="700.0" rx="59.6" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2590.0" y="704.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">timezone</text>
+<ellipse cx="2565.0" cy="762.0" rx="59.6" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2565.0" y="766.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">revision</text>
+<ellipse cx="2600.0" cy="822.0" rx="64.3" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2600.0" y="826.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">frozen_at</text>
+<ellipse cx="2440.0" cy="822.0" rx="69.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2440.0" y="826.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">created_at</text>
+<ellipse cx="2785.0" cy="775.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2785.0" y="779.5" text-anchor="middle" font-size="12.5" font-weight="700" text-decoration="underline" fill="#0f172a">id</text>
+<ellipse cx="2915.0" cy="775.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2915.0" y="779.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">focus</text>
+<ellipse cx="3045.0" cy="775.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="3045.0" y="779.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">stress</text>
+<ellipse cx="2790.0" cy="845.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2790.0" y="849.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">energy</text>
+<ellipse cx="2915.0" cy="845.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2915.0" y="849.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">note</text>
+<ellipse cx="3045.0" cy="845.0" rx="73.7" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="3045.0" y="849.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">recorded_at</text>
+<ellipse cx="3270.0" cy="580.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="3270.0" y="584.5" text-anchor="middle" font-size="12.5" font-weight="700" text-decoration="underline" fill="#0f172a">id</text>
+<ellipse cx="3270.0" cy="648.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="3270.0" y="652.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">label</text>
+<ellipse cx="3245.0" cy="718.0" rx="97.2" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="3245.0" y="722.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">tracking_enabled</text>
+<ellipse cx="3260.0" cy="788.0" rx="83.1" ry="18.0" fill="#f8fafc" stroke="#0f766e" stroke-width="1.6" stroke-dasharray="5,3" />
+<text x="3260.0" y="792.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">consent_epoch</text>
+<ellipse cx="3670.0" cy="600.0" rx="92.5" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="3670.0" y="604.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">token_hash {UK}</text>
+<ellipse cx="3670.0" cy="675.0" rx="69.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="3670.0" y="679.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">expires_at</text>
+<ellipse cx="3670.0" cy="750.0" rx="69.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="3670.0" y="754.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">revoked_at</text>
+<ellipse cx="3280.0" cy="1140.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="3280.0" y="1144.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">id</text>
+<line x1="3272.5" y1="1148.5" x2="3287.5" y2="1148.5" stroke="#0f172a" stroke-width="1.4" stroke-dasharray="4,3" />
+<ellipse cx="3280.0" cy="1215.0" rx="54.9" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="3280.0" y="1219.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">granted</text>
+<ellipse cx="3470.0" cy="1280.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="3470.0" y="1284.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">epoch</text>
+<ellipse cx="3665.0" cy="1140.0" rx="87.8" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="3665.0" y="1144.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">policy_version</text>
+<ellipse cx="3665.0" cy="1215.0" rx="78.4" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="3665.0" y="1219.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">effective_at</text>
+<ellipse cx="2460.0" cy="965.0" rx="59.6" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2460.0" y="969.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">position</text>
+<ellipse cx="2480.0" cy="1035.0" rx="92.5" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2480.0" y="1039.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">planned_minutes</text>
+<ellipse cx="1740.0" cy="1220.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="1740.0" y="1224.5" text-anchor="middle" font-size="12.5" font-weight="700" text-decoration="underline" fill="#0f172a">id</text>
+<ellipse cx="1700.0" cy="1280.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="1700.0" y="1284.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">title</text>
+<ellipse cx="2105.0" cy="1225.0" rx="101.9" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2105.0" y="1229.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">estimated_minutes</text>
+<ellipse cx="2135.0" cy="1288.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2135.0" y="1292.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">due_at</text>
+<ellipse cx="2065.0" cy="1442.0" rx="54.9" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2065.0" y="1446.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">version</text>
+<ellipse cx="2190.0" cy="1500.0" rx="69.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2190.0" y="1504.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">created_at</text>
+<ellipse cx="1625.0" cy="1455.0" rx="97.2" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="1625.0" y="1459.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">first_started_at</text>
+<ellipse cx="1690.0" cy="1515.0" rx="78.4" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="1690.0" y="1519.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">completed_at</text>
+<ellipse cx="2720.0" cy="1225.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2720.0" y="1229.5" text-anchor="middle" font-size="12.5" font-weight="700" text-decoration="underline" fill="#0f172a">code</text>
+<ellipse cx="2905.0" cy="1225.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2905.0" y="1229.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">label</text>
+<ellipse cx="3020.0" cy="1295.0" rx="73.7" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="3020.0" y="1299.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">is_terminal</text>
+<ellipse cx="3025.0" cy="1370.0" rx="92.5" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="3025.0" y="1374.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">sort_order {UK}</text>
+<ellipse cx="1045.0" cy="1835.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="1045.0" y="1839.5" text-anchor="middle" font-size="12.5" font-weight="700" text-decoration="underline" fill="#0f172a">id</text>
+<ellipse cx="1015.0" cy="1915.0" rx="92.5" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="1015.0" y="1919.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">planned_seconds</text>
+<ellipse cx="1055.0" cy="1995.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="1055.0" y="1999.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">status</text>
+<ellipse cx="1485.0" cy="1835.0" rx="125.4" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="1485.0" y="1839.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">start_request_key {UK}</text>
+<ellipse cx="1485.0" cy="1915.0" rx="69.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="1485.0" y="1919.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">started_at</text>
+<ellipse cx="1485.0" cy="1995.0" rx="59.6" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="1485.0" y="1999.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">ended_at</text>
+<ellipse cx="1055.0" cy="2290.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="1055.0" y="2294.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0f172a">id</text>
+<line x1="1047.5" y1="2298.5" x2="1062.5" y2="2298.5" stroke="#0f172a" stroke-width="1.4" stroke-dasharray="4,3" />
+<ellipse cx="1045.0" cy="2375.0" rx="69.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="1045.0" y="2379.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">started_at</text>
+<ellipse cx="1260.0" cy="2465.0" rx="59.6" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="1260.0" y="2469.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">ended_at</text>
+<ellipse cx="1490.0" cy="2345.0" rx="97.2" ry="18.0" fill="#f8fafc" stroke="#0f766e" stroke-width="1.6" stroke-dasharray="5,3" />
+<text x="1490.0" y="2349.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">duration_seconds</text>
+<ellipse cx="1755.0" cy="2040.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="1755.0" y="2044.5" text-anchor="middle" font-size="12.5" font-weight="700" text-decoration="underline" fill="#0f172a">id</text>
+<ellipse cx="1880.0" cy="2115.0" rx="73.7" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="1880.0" y="2119.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">resume_note</text>
+<ellipse cx="2005.0" cy="2040.0" rx="69.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2005.0" y="2044.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">created_at</text>
+<ellipse cx="2425.0" cy="1898.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2425.0" y="1902.5" text-anchor="middle" font-size="12.5" font-weight="700" text-decoration="underline" fill="#0f172a">id</text>
+<ellipse cx="2425.0" cy="1972.0" rx="73.7" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2425.0" y="1976.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">occurred_at</text>
+<ellipse cx="3365.0" cy="2110.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="3365.0" y="2114.5" text-anchor="middle" font-size="12.5" font-weight="700" text-decoration="underline" fill="#0f172a">code</text>
+<ellipse cx="3380.0" cy="2190.0" rx="73.7" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="3380.0" y="2194.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">description</text>
+<ellipse cx="2420.0" cy="2295.0" rx="52.0" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2420.0" y="2299.5" text-anchor="middle" font-size="12.5" font-weight="700" text-decoration="underline" fill="#0f172a">id</text>
+<ellipse cx="2395.0" cy="2375.0" rx="54.9" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2395.0" y="2379.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">payload</text>
+<ellipse cx="2535.0" cy="2468.0" rx="78.4" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2535.0" y="2472.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">processed_at</text>
+<ellipse cx="2745.0" cy="2468.0" rx="59.6" ry="18.0" fill="#ffffff" stroke="#475569" stroke-width="1.6" />
+<text x="2745.0" y="2472.5" text-anchor="middle" font-size="12.5" font-weight="500" fill="#0f172a">attempts</text>
+</svg>
