@@ -161,4 +161,7 @@ test("real database lifecycle, isolation, idempotency, and consent", async () =>
     200,
   );
   await b("/me", "GET", undefined, 401);
+  await a("/account", "DELETE", {
+    password: "maple-river-cedar-42", confirmation: "DELETE",
+  });
 });

@@ -1,6 +1,6 @@
 import pg from "pg";
 import { MongoClient } from "mongodb";
-import { loadMigrations } from "./migrations.js";
+import { applyMigrations } from "./migrations.js";
 import { activityEventValidator } from "./mongo-schema.js";
 
 export const pool = new pg.Pool({
@@ -15,26 +15,11 @@ export let journal;
 
 /** Apply SQL migrations under a global advisory lock, then prepare MongoDB. */
 export async function initialize() {
-  const migrations = await loadMigrations();
   const conn = await pool.connect();
   try {
     await conn.query("BEGIN");
     await conn.query("SELECT pg_advisory_xact_lock(7240031)");
-    for (const m of migrations) {
-      if (m.baseline) {
-        await conn.query(m.sql); // idempotent baseline
-        continue;
-      }
-      const { rowCount } = await conn.query(
-        "SELECT 1 FROM schema_migrations WHERE version=$1",
-        [m.version],
-      );
-      if (rowCount) continue;
-      await conn.query(m.sql);
-      await conn.query("INSERT INTO schema_migrations(version) VALUES($1)", [
-        m.version,
-      ]);
-    }
+    await applyMigrations(conn);
     await conn.query("COMMIT");
   } catch (e) {
     await conn.query("ROLLBACK");

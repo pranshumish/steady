@@ -1,6 +1,6 @@
 # Implementation and verification status
 
-Updated: 1 November 2026.
+Updated: 30 November 2026.
 
 ## Confirmed scope
 
@@ -14,20 +14,19 @@ Tasks, subtasks, plans, focus sessions, resume notes, check-ins, device consent 
 
 ## Verification evidence
 
+The local Docker stack is running with the verified-activity migration applied. The following checks were run for the November 30 tracking update:
+
 | Check | Status |
 |---|---|
-| Unit tests: interval merging/clipping, empty intervals, daylight-saving days, invalid dates, report boundaries, password salts and token digests | 7 passed |
-| JavaScript parser checks | Passed for authored JavaScript |
-| Dependency installation and lockfile | Completed |
-| PostgreSQL migration on a clean real server | Pending |
-| API integration test against PostgreSQL and MongoDB | Written; not run successfully yet |
-| Chrome extension permissions, foreground behavior, idle detection, incognito exclusion and retries | Requires manual Chrome acceptance |
-| Authenticated dashboard interaction and visual review | Requires running backend |
-| Persistence after container restart and outbox failure/recovery | Pending |
+| Unit, PGlite SQL-schema, metrics, and mocked Chrome-worker regressions | Passed (`npm test`) |
+| JavaScript parser and diff whitespace checks | Passed |
+| Real PostgreSQL/MongoDB API lifecycle, account isolation, and consent | Passed (`test/integration.mjs`) |
+| Verified 25-minute task lifecycle, early completion rejection, delayed uploads, overlapping devices, log pagination, and purge | Passed (`test/verified.integration.mjs`) |
+| Chrome extension and authenticated dashboard visual acceptance | Pending: the computer-use tool repeatedly timed out before opening the app |
 
-The current machine has no usable Docker engine. On the latest check, `docker` was unavailable through PATH and the application resource executable was missing. The existing `/usr/local/bin/docker` entry does not provide a working installation. This blocks real-service verification; unit tests are not a substitute.
+Mocked worker tests exercise collection during backend outages, successful queue retry, closing the old domain on excluded pages/window blur, sleep gaps, idle transitions, and offline pause. They do not establish real Chrome permission and event delivery behavior. See [browser tracking](browser-tracking.md) for the setup and manual acceptance steps.
 
-## Acceptance checklist once Docker works
+## Remaining browser acceptance checklist
 
 - Run the README startup commands and verify all services are healthy.
 - Run `docker compose exec app npm run test:integration` and inspect failures.

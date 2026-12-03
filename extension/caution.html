@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Caution · Banned website — Steady</title>
+  <link rel="stylesheet" href="caution.css">
+</head>
+<body>
+  <main class="card" role="alertdialog" aria-labelledby="caution-title">
+    <span class="badge">Caution · Banned website</span>
+    <h1 id="caution-title">This site is paused on your Steady list.</h1>
+    <div class="domain" id="blocked-domain">blocked site</div>
+    <p>You added this domain to your Steady banned websites list to protect your focus session and reduce context-switching.</p>
+    <p>Time spent on banned websites never counts toward verified task goals.</p>
+    <div class="actions">
+      <a class="btn primary" href="http://localhost:3000" id="back-steady">Back to Steady workspace</a>
+      <button type="button" class="btn" id="close-tab">Close tab</button>
+      <button type="button" class="btn caution" id="proceed-anyway">Proceed anyway (5-minute pause)</button>
+    </div>
+    <p class="status" id="caution-status" role="status"></p>
+  </main>
+  <script src="caution.js"></script>
+</body>
+</html>

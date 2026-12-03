@@ -10,6 +10,7 @@ import {
   activityReport,
   workflowMetrics,
 } from "../src/metrics.js";
+import { analyzeBehavior } from "../src/ml.js";
 import { hashToken } from "../src/security.js";
 
 const WARMUP_RUNS = 5;
@@ -540,6 +541,44 @@ function runWorkflowTelemetryBenchmark() {
   };
 }
 
+// 5. Polyglot ML Behavioral Fusion Benchmarks (MongoDB events x PostgreSQL segments/checkins/bans)
+function runPolyglotFusionBenchmarks() {
+  const { start, end } = dayWindow("2026-10-01", "America/New_York");
+  const segments = [
+    { started_at: new Date(start + 9 * 3600000).toISOString(), ended_at: new Date(start + 10 * 3600000).toISOString(), required_domains: ["leetcode.com", "docs.python.org"] },
+    { started_at: new Date(start + 14 * 3600000).toISOString(), ended_at: new Date(start + 15 * 3600000).toISOString(), required_domains: ["scholar.google.com"] },
+  ];
+  const checkins = [
+    { focus: 4, stress: 2, energy: 4, recorded_at: new Date(start + 9.5 * 3600000).toISOString() },
+    { focus: 2, stress: 4, energy: 2, recorded_at: new Date(start + 14.5 * 3600000).toISOString() },
+    { focus: 5, stress: 1, energy: 5, recorded_at: new Date(start + 18.5 * 3600000).toISOString() },
+  ];
+  const pgContext = {
+    segments,
+    checkins,
+    bannedDomains: ["youtube.com"],
+    openTasks: [{ id: "t-1", title: "Practice SQL", status: "in_progress", estimated_minutes: 25, required_domains: ["leetcode.com"], verified_seconds: 600 }],
+    polyglotHealth: { postgres: { tasks: 4, sessions: 2, segments: 2, checkins: 3, outboxTotal: 6, outboxProcessed: 6, outboxSyncPct: 100, consentEpochDrift: 0 }, mongodb: { activityEvents: 10000, taskEventMirror: 6 } },
+  };
+  const rows = [];
+  for (const n of [1000, 5000, 10000]) {
+    const events = generateOverlappingEvents(n, start, end);
+    const { stats, last } = measureWorkload(() =>
+      analyzeBehavior(events, start, end, "America/New_York", pgContext),
+    );
+    assert.equal(last.status, "ok");
+    assert.ok(last.focusPurity.bannedExposure.bannedSeconds > 0);
+    rows.push({
+      workload: `Polyglot ML fusion (${n.toLocaleString()} events)`,
+      variant: "mlAnalyzeFusion",
+      n,
+      ...stats,
+      invariantViolations: 0,
+    });
+  }
+  return rows;
+}
+
 const environment = {
   cpuModel: os.cpus()[0]?.model || "unknown",
   cpuCores: os.cpus().length,
@@ -556,6 +595,7 @@ const results = [
   await runFocusConcurrencyBenchmark(),
   runConsentEpochBenchmark(),
   runWorkflowTelemetryBenchmark(),
+  ...runPolyglotFusionBenchmarks(),
 ];
 
 const payload = {

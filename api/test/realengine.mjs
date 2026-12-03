@@ -318,7 +318,8 @@ test(
     const mongoColName = `rt_activity_cmp_${suffix}`;
     const userId = randomUUID();
     const device = { id: randomUUID(), user_id: userId };
-    const { start, end } = dayWindow("2026-10-29", "UTC");
+    const todayIso = new Date().toISOString().slice(0, 10);
+    const { start, end } = dayWindow(todayIso, "UTC");
 
     const docs = [];
     for (let i = 0; i < 10000; i++) {

@@ -10,7 +10,7 @@ import assert from "node:assert/strict";
 import { randomUUID } from "node:crypto";
 import { PGlite } from "@electric-sql/pglite";
 import { btree_gist } from "@electric-sql/pglite/contrib/btree_gist";
-import { loadMigrations } from "../src/migrations.js";
+import { loadMigrations, applyMigrations } from "../src/migrations.js";
 import { eraseAccount, ERASURE_ORDER } from "../src/erasure.js";
 
 let db;
@@ -514,4 +514,15 @@ test("erasure leaves the append-only guard active for later transactions", async
     await tx.query("SET LOCAL steady.allow_erasure='on'");
   });
   await rejects(q("DELETE FROM task_events WHERE id=$1", [e.id]), /append-only/);
+});
+
+test("restarting migrations preserves hardened plan guards and all existing data", async () => {
+  const migrations = (await loadMigrations()).map(m => ({ ...m, sql: m.sql.replace("CREATE EXTENSION IF NOT EXISTS pgcrypto;", "") }));
+  const before = await q("SELECT count(*)::int AS n FROM users");
+  await applyMigrations(db, migrations);
+  await applyMigrations(db, migrations);
+  const after = await q("SELECT count(*)::int AS n FROM users");
+  assert.equal(before.rows[0].n, after.rows[0].n);
+  const { rows } = await q("SELECT pg_get_functiondef('protect_plan'::regproc) AS body");
+  assert.match(rows[0].body, /steady.allow_erasure/);
 });

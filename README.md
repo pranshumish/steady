@@ -2,7 +2,7 @@
 
 A local task and reflection workspace with ADHD-informed interaction design. Users break work into steps, save a daily plan, run focus sessions, leave a note for their next return, and reflect on their day. Optional Chrome tracking adds domain-level observations. The application does not diagnose ADHD or infer attention from browsing.
 
-**Delivery status:** application source, extension, database schema and automated checks are included. Seven unit tests passed during development. Real PostgreSQL/MongoDB integration and Chrome extension acceptance testing remain pending because Docker is unavailable on the development computer. See [verification status](docs/implementation-status.md).
+**Current tracking:** Chrome companion connection, foreground-domain activity logs, and task time goals verified against uploaded browser observations are implemented. Unit and real PostgreSQL/MongoDB integration tests pass; real Chrome UI acceptance remains to be completed. See [browser tracking and verification](docs/browser-tracking.md).
 
 ## Start the application
 
@@ -29,15 +29,15 @@ The second command stops the application while keeping database data. Do not add
 
 If Docker is unavailable, install or repair Docker Desktop and start its engine before continuing. A static web server cannot replace this backend. The old `steady-demo` sibling folder is a separate illustrative prototype.
 
-## Connect Chrome
+## Connect Chrome and verify time
 
-1. Open `chrome://extensions`, enable Developer mode, and choose **Load unpacked**.
-2. Select this project's `extension` directory.
-3. In Steady → Preferences, generate a pairing token. Copy it into the extension popup and select **Pair**.
-4. Select **Enable tracking** in the popup and approve its optional browser permissions.
-5. Browse a normal HTTP/HTTPS page for at least a minute. Return to Steady and refresh My insights.
+1. Open `chrome://extensions`, enable Developer mode, choose **Load unpacked**, and select this project's `extension` directory. If already installed, **Reload** it and approve any updated permissions.
+2. Reload **http://localhost:3000** and sign in. Click **Connect & enable tracking** in the connection banner. The extension reconnects automatically on future visits; pause remains respected.
+3. Add a task with **25 target minutes** and **required domains**, for example `leetcode.com`.
+4. Start its focus session and work on those sites. Only active foreground time on the required domains counts. Other sites, idle time, pauses, and unknown gaps earn no credit.
+5. Use **Activity log** to see timestamped browsing and task progress. End the session, then mark the task complete when it reaches **25:00 verified**. Early completion is rejected by the backend.
 
-Pairing alone does not enable collection. Tokens expire after 30 days. Keep the default localhost port 3000; changing the port also requires changes to the extension's manifest and worker URL. Pause clears unsent records. Revoking a device in Steady rejects further uploads. Incognito access is disabled by the manifest.
+The browser extension is necessary to observe other tabs. It logs domain names and timestamps, not page contents or full URLs. Updates normally arrive within 30 seconds, followed by the dashboard's 15-second refresh. Manual timers remain available for tasks without required domains. [Setup, limits, privacy, and testing details](docs/browser-tracking.md).
 
 ## What is included
 
@@ -46,7 +46,8 @@ Pairing alone does not enable collection. Tokens expire after 30 days. Keep the 
 - Immutable daily-plan revisions with copied time estimates.
 - Focus sessions with pause/resume, retry-safe starts and recorded work segments.
 - Resume notes and optional focus/stress/energy check-ins.
-- Domain/category event ingestion with explicit consent, upload deduplication and retention.
+- Domain/category event ingestion with explicit consent, offline retry, upload deduplication, and retention.
+- Required-domain task goals, verified progress across sessions, server-enforced completion, and a paginated activity timeline.
 - Daily/hourly activity, domain totals, tab transitions, recorded focus time, check-in extrema and original-plan completion.
 - Data export, browser-record deletion, device revocation, quiet overview and reduced motion.
 
